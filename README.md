@@ -8,10 +8,6 @@ one with Django: database models, serializers, validation, authentication,
 permissions, CRUD endpoints, filtering, pagination, aggregate queries, testing,
 and migrations.
 
-> This is an educational project, not a financial product. Review and strengthen
-> its security and deployment configuration before using it with real financial
-> data or exposing it publicly.
-
 ## What You Can Learn
 
 ### API and REST basics
@@ -397,32 +393,6 @@ peoplehub/
 └── requirements.txt
 ```
 
-## Learning Exercises
 
-Once the existing API makes sense, try extending it:
-
-- Add category filtering and date-range filtering tests.
-- Add password validation to the registration API.
-- Add a user profile endpoint and a token logout/revocation endpoint.
-- Add a configurable page size and ordering.
-- Add a monthly budget model and budget-versus-spending report.
-- Add a currency field and decide how summaries should handle multiple currencies.
-- Add tests for invalid amounts, mismatched category types, and invalid dates.
-- Add PostgreSQL configuration and deployment documentation.
-- Add OpenAPI/Swagger documentation.
-
-## Important Notes and Future Improvements
-
-- The project uses SQLite for convenient local development. Consider PostgreSQL
-  for a deployed application.
-- The database file is local development data and should not be committed.
-- Token authentication tokens do not expire by default. A real application
-  should consider token rotation, expiry, or an authentication approach such as
-  JWT, and implement logout/revocation behavior.
-- Registration currently checks required fields and duplicate usernames, but
-  does not apply Django's configured password validators through a serializer.
-- There is no frontend; the API can be explored through DRF's browser pages,
-  PowerShell, Postman, or another HTTP client.
-- Do not use real or sensitive financial information in this learning project.
 
 
